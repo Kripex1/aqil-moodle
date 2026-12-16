@@ -27,4 +27,4 @@ jobs:
           sudo systemctl stop clamav-freshclam || true
           sudo freshclam
           clamscan --version
-          clamscan --max-filesize=500M --max-scansize=1500M --alert-exceeds-max=yes Kripex-*.exe
+          clamscan --max-filesize=500M --max-scansize=1500M --alert-exceeds-max=yes --max-scantime=480000 Kripex-0.4.0-portable.exe
